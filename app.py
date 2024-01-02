@@ -15,7 +15,7 @@ from TTS.api import TTS
 device = "cuda" if torch.cuda.is_available() else "cpu"
 
 # Init TTS
-tts = TTS("/home/user/.local/share/tts/tts_models/multilingual/multi-dataset/xtts_v2").to(device)
+tts = TTS("/tts_models/multilingual/multi-dataset/xtts_v2").to(device)
 
 def voice_clone(text: str, speaker_wav: str, language: str):
     # Run TTS
