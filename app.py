@@ -12,10 +12,10 @@ import torch
 from TTS.api import TTS
 
 # Get device
-device = "cpu" if torch.cuda.is_available() else "cpu"
+device = "cuda" if torch.cuda.is_available() else "cpu"
 
 # Init TTS
-tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to(device)
+tts = TTS("/home/user/.local/share/tts/tts_models--multilingual--multi-dataset--xtts_v2").to(device)
 
 def voice_clone(text: str, speaker_wav: str, language: str):
     # Run TTS
