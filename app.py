@@ -24,8 +24,8 @@ def voice_clone(text: str, speaker_wav: str, language: str):
     return "output.wav"
 
 iface = gr.Interface(fn=voice_clone, 
-                     inputs=["text", gr.Audio(type="filepath"), gr.Radio(['ko', 'en'], label="Language")], 
+                     inputs=["text", gr.Audio(type="filepath"), gr.Radio(['ru', 'en', 'zh-cn', 'ja', 'de', 'fr', 'it', 'pt', 'pl', 'tr', 'ko', 'nl', 'cs', 'ar', 'es', 'hu'], label="Язык речи")]
                      outputs=gr.Audio(type="filepath"), 
-                     title="IMCapusle Voice Clone")
+                     title="Voice Clone")
 
 iface.launch()
