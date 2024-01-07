@@ -90,7 +90,7 @@ class BaseGANVocoderConfig(BaseVocoderConfig):
             Parameters for the L1 spectrogram loss. Defaults to
             `{
                 "use_mel": True,
-                "sample_rate": 22050,
+                "sample_rate": 32000,
                 "n_fft": 1024,
                 "hop_length": 256,
                 "win_length": 1024,
@@ -155,7 +155,7 @@ class BaseGANVocoderConfig(BaseVocoderConfig):
     l1_spec_loss_params: dict = field(
         default_factory=lambda: {
             "use_mel": True,
-            "sample_rate": 22050,
+            "sample_rate": 32000,
             "n_fft": 1024,
             "hop_length": 256,
             "win_length": 1024,
