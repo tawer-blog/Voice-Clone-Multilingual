@@ -24,7 +24,9 @@ def voice_clone(text: str, speaker_wav: str, language: str):
     return "output.wav"
 
 iface = gr.Interface(fn=voice_clone, 
-                     inputs=["text", gr.Audio(type="filepath", label="Загрузить аудиофайл"), gr.Radio(['ru', 'en', 'zh-cn', 'ja', 'de', 'fr', 'it', 'pt', 'pl', 'tr', 'ko', 'nl', 'cs', 'ar', 'es', 'hu'], label="Выбрать язык")],
+                     inputs=[gr.Textbox(lines=2, placeholder="Введите текст, который хотите преобразовать...", label="Введите текст"),
+                             gr.Audio(type="filepath", label="Загрузить аудиофайл"),
+                             gr.Radio(['ru', 'en', 'zh-cn', 'ja', 'de', 'fr', 'it', 'pt', 'pl', 'tr', 'ko', 'nl', 'cs', 'ar', 'es', 'hu'], label="Выбрать язык")],
                      outputs=gr.Audio(type="filepath", label="Сгенерированный аудиофайл"), 
                      title="Голосовое клонированние")
 
