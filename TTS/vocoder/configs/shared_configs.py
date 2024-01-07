@@ -50,7 +50,7 @@ class BaseVocoderConfig(BaseTrainingConfig):
     conv_pad: int = 0  # additional padding against convolutions applied to spectrograms
     use_cache: bool = False  # use in memory cache to keep the computed features. This might cause OOM.
     # OPTIMIZER
-    epochs: int = 10000  # total number of epochs to train.
+    epochs: int = 500  # total number of epochs to train.
     wd: float = 0.0  # Weight decay weight.
     optimizer: str = "AdamW"
     optimizer_params: dict = field(default_factory=lambda: {"betas": [0.8, 0.99], "weight_decay": 0.0})
