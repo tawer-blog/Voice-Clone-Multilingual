@@ -1,5 +1,5 @@
 ---
-title: Voice Clone
+title: Voice Clone Multilingual
 emoji: 🏃
 colorFrom: blue
 colorTo: blue
