@@ -23,7 +23,7 @@ def voice_clone(text: str, speaker_wav: str, language: str):
     tts.tts_to_file(text=text, speaker_wav=speaker_wav, language=language, file_path="output.wav")
     return "output.wav"
 
-iface = gr.Interface(fn=voice_clone, 
+iface = gr.Interface(fn=voice_clone, theme="Nymbo/Alyx_Theme", 
                      inputs=[gr.Textbox(lines=2, placeholder="Enter the text...", label="Text"),
                              gr.Audio(type="filepath", label="Upload audio file"),
                              gr.Radio(['ru', 'en', 'zh-cn', 'ja', 'de', 'fr', 'it', 'pt', 'pl', 'tr', 'ko', 'nl', 'cs', 'ar', 'es', 'hu'], label="language"),
