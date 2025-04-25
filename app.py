@@ -26,7 +26,7 @@ def voice_clone(text: str, speaker_wav: str, language: str):
 iface = gr.Interface(fn=voice_clone, theme="Nymbo/Alyx_Theme", 
                      inputs=[gr.Textbox(lines=2, placeholder="Enter the text...", label="Text"),
                              gr.Audio(type="filepath", label="Upload audio file"),
-                             gr.Radio(['ru', 'en', 'zh-cn', 'ja', 'de', 'fr', 'it', 'pt', 'pl', 'tr', 'ko', 'nl', 'cs', 'ar', 'es', 'hu'], label="language"),
+                             gr.Radio(['ru', 'en', 'zh-cn', 'ja', 'de', 'fr', 'it', 'pt', 'pl', 'tr', 'ko', 'nl', 'cs', 'ar', 'es', 'hu','th'], label="language"),
                             ],
                      outputs=gr.Audio(type="filepath", label="Generated audio file"), 
                      title="Voice Cloning")
